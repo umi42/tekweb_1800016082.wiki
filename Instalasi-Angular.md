@@ -25,4 +25,6 @@ Terdapat tiga hal yang harus kita pastikan sebelum melakukan installasi angular 
 
 * dan gambar yang terakhir ini adalah proses terakhirnya 
 
-   ![11](https://user-images.githubusercontent.com/62323789/77826173-64ba5480-7140-11ea-8828-7602f2ef76b2.png)
+   ![11](https://user-images.githubusercontent.com/62323789/77826173-64ba5480-7140-11ea-8828-7602f2ef76b2.png)*
+
+   ![12](https://user-images.githubusercontent.com/62323789/77840734-d338fa00-71b4-11ea-91ff-14bc6b15612f.png)
